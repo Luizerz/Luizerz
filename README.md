@@ -5,7 +5,7 @@
 * 💼 &nbsp; Alumini da <a href="http://developeracademy.ifce.edu.br">Apple Developer Academy IFCE</a>.
 
 <div>
-  <a href="https://github.com/ThiagoHBA">
+  <a href="https://github.com/luizerz">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Luizerz&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luizerz&layout=compact&langs_count=7&theme=dark&hide=tex,html"/>
 </div>
